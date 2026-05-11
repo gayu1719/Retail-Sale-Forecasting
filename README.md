@@ -1,4 +1,4 @@
-# Retail Sales & Inventory Analytics — France
+# Retail Sale Forecasting
 
 I built this project as a hands‑on exercise to explore how multi‑year retail data can be transformed into insightful dashboards. The goal is to show what’s possible when you combine Python with Power BI and a bit of creative storytelling.
 
